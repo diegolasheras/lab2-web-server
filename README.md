@@ -31,9 +31,14 @@ A minimal Spring Boot + Kotlin starter for Lab 2. Complete the tasks in `docs/GU
 
 ## Assignment tasks
 See `docs/GUIDE.md` for detailed steps:
-- Customize the whitelabel error page using Thymeleaf
-- Implement `/time` endpoint (DTO + service + controller)
-- Enable HTTP/2 and SSL with a PKCS12 keystore
+- [x] Customize the whitelabel error page using Thymeleaf
+- [x] Implement `/time` endpoint (DTO + service + controller)
+- [x] Enable HTTP/2 and SSL with a PKCS12 keystore
+
+
+## Endpoints Principales
+* **Endpoint de Hora (`/time`)**: Devuelve la hora y fecha actual del servidor en formato **JSON**.
+
 
 ## Code quality and formatting
 ```bash
